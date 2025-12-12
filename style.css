@@ -1,0 +1,93 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body {
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+.card{
+    /* height: 300px; */
+    width: 500px;
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px;
+}
+.toptxt{
+    margin-bottom: 20px;
+}
+.toptxt p{
+    color: rgb(62, 62, 62);
+    text-align: center;
+    font-weight: bold;
+}
+.toptxt span{
+    font-weight: bold;
+    color: royalblue;
+    cursor: pointer;
+}
+.outer{
+    height: 20px;
+    width: 100%;
+    background-color: grey;
+    border-radius: 30px;
+    overflow: hidden;
+}
+.inner{
+    height: 100%;
+    width: 0%;
+    border-radius: 100px;
+    background-color: green;
+}
+
+.bottom{
+    margin-top: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.bottom h2{
+    font-size: 40px;
+    /* font-weight: 900; */
+}
+.bottom button{
+    padding: 12px 25px;
+    background-color: green;
+    color: white;
+    border-radius: 10px;
+        border: none;
+    outline: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+button:active{
+    transform: scale(0.9);
+}
+
+.bottxt{
+    display: none;
+    margin-top: 20px;
+    margin-bottom: 0px;
+}
+.bottxt p{
+    color: rgb(62, 62, 62);
+    text-align: center;
+    font-weight: bold;
+}
+.bottxt span{
+    font-weight: bold;
+    color: royalblue;
+    cursor: pointer;
+}
